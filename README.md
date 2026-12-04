@@ -18,10 +18,6 @@
 - JavaScript
 - Git & GitHub
 
-🚀 My Projects
-
-- Digital Contact Book
-
 ⚡ Fun Fact
 
 I believe every great developer starts as a beginner!
