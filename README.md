@@ -1,16 +1,27 @@
-## Hi there 👋
+👋 About Me
 
-<!--
-**sakshamhiwale0-art/sakshamhiwale0-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I'm a B.Tech CSE Student.
 
-Here are some ideas to get you started:
+💻 I enjoy exploring technology and turning creative ideas into projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤝 I'm open to collaborating on beginner-friendly projects.
+
+🌱 Currently exploring Python, Web Development and Git.
+
+🎯 My goal is to keep building, experimenting and improving my skills.
+
+💻 Tech Stack
+
+- Python
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+🚀 My Projects
+
+- Digital Contact Book
+
+⚡ Fun Fact
+
+I believe every great developer starts as a beginner!
